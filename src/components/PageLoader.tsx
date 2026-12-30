@@ -24,7 +24,7 @@ export function PageLoader({
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0, transition: { duration: 0.35, ease: EASE_OUT } }}
-      className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#080E1E] px-6 text-white architectural-grid"
+      className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#09090B] px-6 text-white architectural-grid"
       role="status"
       aria-live="polite"
       aria-label={label}
@@ -34,7 +34,7 @@ export function PageLoader({
         aria-hidden="true"
         animate={{ scale: [1, 1.15, 1], opacity: [0.22, 0.36, 0.22] }}
         transition={{ duration: 2.2, repeat: Infinity, ease: 'easeInOut' }}
-        className="pointer-events-none absolute h-72 w-72 rounded-full bg-blue-600 blur-[90px]"
+        className="pointer-events-none absolute h-72 w-72 rounded-full bg-[#D4AF37] blur-[100px]"
       />
 
       {/* Logo Orbital Rings */}
@@ -44,14 +44,14 @@ export function PageLoader({
           aria-hidden="true"
           animate={{ rotate: 360 }}
           transition={{ duration: 2.2, repeat: Infinity, ease: 'linear' }}
-          className="absolute inset-0 rounded-full border-2 border-white/10 border-t-amber-400 border-r-sky-400"
+          className="absolute inset-0 rounded-full border-2 border-white/10 border-t-[#F0C75E] border-r-[#D4AF37]"
         />
         {/* Inner counter-rotating subtle ring */}
         <motion.div
           aria-hidden="true"
           animate={{ rotate: -360 }}
           transition={{ duration: 3.1, repeat: Infinity, ease: 'linear' }}
-          className="absolute inset-2.5 rounded-full border border-white/10 border-b-blue-500"
+          className="absolute inset-2.5 rounded-full border border-white/10 border-b-[#A67C1E]"
         />
         {/* Circular TDZ Logo */}
         <motion.img
@@ -85,7 +85,7 @@ export function PageLoader({
             initial={{ scaleX: 0 }}
             animate={{ scaleX: 1 }}
             transition={{ duration: durationMs / 1000, ease: [0.22, 1, 0.36, 1] }}
-            className="h-full w-full origin-left bg-gradient-to-r from-amber-400 via-sky-400 to-blue-500"
+            className="h-full w-full origin-left bg-gradient-to-r from-[#A67C1E] via-[#F0C75E] to-[#D4AF37]"
           />
         </div>
       </motion.div>

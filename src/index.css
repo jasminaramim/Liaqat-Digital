@@ -4,16 +4,39 @@
   --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Liaqat Digital / Trusted Deals Zone Brand Tokens */
+  --color-obsidian: #09090B;
+  --color-onyx: #111114;
+  --color-charcoal: #1A1A1F;
+  --color-gold: #D4AF37;
+  --color-gold-light: #F0C75E;
+  --color-gold-dark: #A67C1E;
+  --color-ivory: #FAF9F5;
+  --color-ink: #0F0F12;
+  --color-ink-muted: #4A4A55;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
     font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
   }
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  p {
+    text-wrap: pretty;
   }
 
   .tabular-nums {
@@ -35,9 +58,16 @@
 
 .architectural-grid {
   background-image:
-    linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+    linear-gradient(to right, rgba(212, 175, 55, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 175, 55, 0.065) 1px, transparent 1px);
   background-size: 48px 48px;
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #F5D77F 0%, #D4AF37 55%, #B88A1E 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 @media (prefers-reduced-motion: reduce) {

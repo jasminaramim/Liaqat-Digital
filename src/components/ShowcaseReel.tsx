@@ -89,12 +89,12 @@ export function ShowcaseReel() {
   return (
     <section
       aria-label="Visual Studio Showreel"
-      className="relative overflow-hidden border-t border-white/10 bg-[#060B17] py-16 text-white lg:py-20"
+      className="relative overflow-hidden border-t border-white/10 bg-[#09090B] py-16 text-white lg:py-20"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-sky-400">
+            <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#F0C75E]">
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
               Studio Showreel
             </p>
@@ -133,7 +133,7 @@ export function ShowcaseReel() {
         </div>
 
         {/* Cinematic Stage with Ken Burns Slow-Motion Pan/Zoom */}
-        <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#080E1E] shadow-2xl">
+        <div className="relative overflow-hidden rounded-2xl border border-[#D4AF37]/20 bg-[#111114] shadow-2xl">
           <div className="relative aspect-[16/9] max-h-[540px] w-full overflow-hidden">
             <AnimatePresence mode="wait">
               <motion.div
@@ -159,22 +159,22 @@ export function ShowcaseReel() {
             {/* Atmospheric dark gradient veil for effortless text readability */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#060B17]/95 via-[#060B17]/35 to-[#060B17]/20"
+              className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#09090B]/95 via-[#09090B]/40 to-[#09090B]/20"
             />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#060B17]/80 via-transparent to-transparent"
+              className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#09090B]/85 via-transparent to-transparent"
             />
 
             {/* Top subtle badge */}
             <div className="absolute left-5 top-5 right-5 flex items-center justify-between gap-3 sm:left-8 sm:top-7 sm:right-8">
-              <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-[#080E1E]/65 px-3 py-1 text-[11px] font-medium text-sky-300 backdrop-blur-md">
+              <span className="inline-flex items-center gap-2 rounded-full border border-[#D4AF37]/30 bg-[#09090B]/75 px-3 py-1 text-[11px] font-semibold text-[#F0C75E] backdrop-blur-md">
                 <span
-                  className={`h-1.5 w-1.5 rounded-full ${isPlaying ? 'animate-pulse bg-sky-400' : 'bg-slate-400'}`}
+                  className={`h-1.5 w-1.5 rounded-full ${isPlaying ? 'animate-pulse bg-[#F0C75E]' : 'bg-zinc-400'}`}
                 />
                 {active.eyebrow}
               </span>
-              <span className="hidden rounded-full border border-white/15 bg-[#080E1E]/65 px-3 py-1 font-mono text-[11px] font-semibold text-white backdrop-blur-md sm:inline-flex">
+              <span className="hidden rounded-full border border-white/15 bg-[#09090B]/75 px-3 py-1 font-mono text-[11px] font-semibold text-white backdrop-blur-md sm:inline-flex">
                 {active.metric}
               </span>
             </div>
@@ -199,7 +199,7 @@ export function ShowcaseReel() {
                   <div className="mt-4 flex flex-wrap items-center gap-3 sm:mt-5">
                     <a
                       href={active.ctaHref}
-                      className="inline-flex h-10 items-center gap-2 rounded-lg bg-blue-600 px-5 text-xs font-semibold text-white transition-colors hover:bg-blue-500 sm:h-11 sm:text-sm"
+                      className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#D4AF37] px-5 text-xs font-bold text-[#09090B] transition-colors hover:bg-[#F0C75E] sm:h-11 sm:text-sm"
                     >
                       {active.ctaLabel}
                       <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -220,7 +220,7 @@ export function ShowcaseReel() {
                   key={slide.id}
                   type="button"
                   onClick={() => setActiveIndex(idx)}
-                  className={`group relative overflow-hidden bg-[#080E1E] px-4 py-3.5 text-left transition-colors ${
+                  className={`group relative overflow-hidden bg-[#111114] px-3 py-3.5 text-left transition-colors sm:px-4 ${
                     isActive ? 'bg-white/[0.06]' : 'hover:bg-white/[0.03]'
                   }`}
                 >
@@ -235,24 +235,24 @@ export function ShowcaseReel() {
                           duration: isPlaying ? SLIDE_DURATION_MS / 1000 : 0.3,
                           ease: 'linear',
                         }}
-                        className="h-full origin-left bg-gradient-to-r from-blue-500 to-sky-400"
+                        className="h-full origin-left bg-gradient-to-r from-[#A67C1E] via-[#F0C75E] to-[#D4AF37]"
                       />
                     )}
                   </div>
 
-                  <div className="flex items-center gap-3">
+                  <div className="flex items-center gap-2.5 sm:gap-3">
                     <img
                       src={slide.image}
                       alt=""
                       aria-hidden="true"
-                      className={`h-9 w-12 shrink-0 rounded-md object-cover transition-all ${
-                        isActive ? 'ring-1 ring-sky-400 opacity-100' : 'opacity-55 group-hover:opacity-85'
+                      className={`h-9 w-11 shrink-0 rounded-md object-cover transition-all sm:w-12 ${
+                        isActive ? 'ring-1 ring-[#F0C75E] opacity-100' : 'opacity-55 group-hover:opacity-85'
                       }`}
                     />
                     <div className="min-w-0">
                       <p
                         className={`truncate font-mono text-[10px] font-semibold ${
-                          isActive ? 'text-sky-400' : 'text-slate-400'
+                          isActive ? 'text-[#F0C75E]' : 'text-zinc-400'
                         }`}
                       >
                         {slide.eyebrow}
