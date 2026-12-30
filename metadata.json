@@ -1,0 +1,6 @@
+{
+  "name": "Liaqat Digital Agency",
+  "description": "Smart Business Management SaaS Platform for Liaqat Digital Agency featuring a public agency website, retail & web product store, customer portal, and Super Admin CMS dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
